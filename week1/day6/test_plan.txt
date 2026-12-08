@@ -1,0 +1,8 @@
+2 + 2       → 4
+7 / 0       → Cannot divide by zero
+3 & 4       → Unknown operator
+6 % 0       → Cannot divide by zero
+5 // 0      → Cannot divide by zero
+10 // 5     → 2
+4 * 3       → 12
+2 - 2       → 0
