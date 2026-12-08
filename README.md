@@ -3,4 +3,4 @@
 Learning Python → LLMs → RAG → Multi-agent systems.
 
 ## Progress
-- Week 1: Python basics, terminal, Git
+- Week 1: Python basics, terminal, Git, if/elif/else , operator
