@@ -77,3 +77,68 @@ How many numbers do you want to enter? 2
 Enter number 1: 1
 Enter number 2: 2
 Total = 3.00 Average = 1.50
+
+Calculator
+Enter first number : 1
+Enter operator : +
+Enter second number : 2
+1.0 + 2.0 = 3.0
+Another calculation? (yes/no): yes
+Enter first number : 2
+Enter operator : -
+Enter second number : 2
+2.0 - 2.0 = 0.0
+Another calculation? (yes/no): no
+Thank you.
+
+Enter first number : 5
+Enter operator : *
+Enter second number : 5
+5.0 * 5.0 = 25.0
+Another calculation? (yes/no): yes
+Enter first number : 8
+Enter operator : /
+Enter second number : 2
+8.0 / 2.0 = 4.0
+Another calculation? (yes/no): no
+Thank you.
+
+Enter first number : 6
+Enter operator : //
+Enter second number : 2
+6.0 // 2.0 = 3.0
+Another calculation? (yes/no): yes
+Enter first number : 8
+Enter operator : //
+Enter second number : 0
+Error: Cannot divide by zero.
+Another calculation? (yes/no): maybe
+Invalid input. Exiting!
+
+Enter first number : 5
+Enter operator : %
+Enter second number : 3
+5.0 % 3.0 = 2.0
+Another calculation? (yes/no): no
+Thank you.
+
+Enter first number : 3
+Enter operator : /
+Enter second number : 0
+Error: Cannot divide by zero.
+Another calculation? (yes/no): no
+Thank you.
+
+Enter first number : 3
+Enter operator : /
+Enter second number : 0
+Error: Cannot divide by zero.
+Another calculation? (yes/no): no
+Thank you.
+
+Enter first number : 3
+Enter operator : **
+Enter second number : 3
+3.0 ** 3.0 = 27.0
+Another calculation? (yes/no): NO
+Thank you.
