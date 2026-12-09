@@ -17,13 +17,13 @@ else:
 
 # Part 3: decide what to print
 # - no hours?   → print only the minute text
-if hours == 0 and remaining_minutes > 0:
+if hours == 0:
     print(remaining_minutes_text)
 # - no minutes? → print only the hour text
-if hours > 0 and remaining_minutes == 0:
+elif remaining_minutes == 0:
     print(hour_text)
 # - both?       → join them with "and"
-if hours > 0 and remaining_minutes > 0:
+else:
     print(f"{hour_text} and {remaining_minutes_text}")
 
 
