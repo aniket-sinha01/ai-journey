@@ -1,0 +1,39 @@
+['1. Add task', '2. Show tasks', '3. Remove task', '4. Quit']
+Choose: 3
+No task yet
+
+['1. Add task', '2. Show tasks', '3. Remove task', '4. Quit']
+Choose: 1
+Enter task: Buy Milk
+Added: Buy Milk
+
+['1. Add task', '2. Show tasks', '3. Remove task', '4. Quit']
+Choose: 2
+1. Buy Milk
+
+['1. Add task', '2. Show tasks', '3. Remove task', '4. Quit']
+Choose: 1
+Enter task: Get Bread
+Added: Get Bread
+
+['1. Add task', '2. Show tasks', '3. Remove task', '4. Quit']
+Choose: 3
+Enter task number to remove: 3
+Enter valid task number
+
+['1. Add task', '2. Show tasks', '3. Remove task', '4. Quit']
+Choose: 7
+Invalid choice. Please choose 1-4.
+
+['1. Add task', '2. Show tasks', '3. Remove task', '4. Quit']
+Choose: 3
+Enter task number to remove: 2
+Removed: Get Bread
+
+['1. Add task', '2. Show tasks', '3. Remove task', '4. Quit']
+Choose: 2
+1. Buy Milk
+
+['1. Add task', '2. Show tasks', '3. Remove task', '4. Quit']
+Choose: 4
+Goodbye!

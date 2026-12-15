@@ -2,8 +2,10 @@ while True:
     number1 = float(input("Enter first number : "))
     operator = input("Enter operator : ")
     number2 = float(input("Enter second number : "))
-    is_division = operator == "/" or operator == "//" or operator == "%"
-    if operator != "+" and operator != "-" and operator != "*" and operator != "/" and operator != "//" and operator != "**" and operator != "%":
+    division_operator = ["/", "//", "%"]
+    is_division = operator in division_operator
+    valid_operators = ["+", "-", "*", "/", "//", "%", "**"]
+    if operator not in valid_operators:
         print("Unknown operator") 
     elif number2 == 0 and is_division:
         print("Error: Cannot divide by zero.")
